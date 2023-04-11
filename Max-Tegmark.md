@@ -1,0 +1,1 @@
+# [Life 3.0](https://en.wikipedia.org/wiki/Life_3.0)
